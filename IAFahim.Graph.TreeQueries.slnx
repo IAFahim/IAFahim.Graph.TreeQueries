@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.Graph.TreeQueries.Bench/IAFahim.Graph.TreeQueries.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Graph.TreeQueries/IAFahim.Graph.TreeQueries.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.Graph.TreeQueries.Tests/IAFahim.Graph.TreeQueries.Tests.csproj" />
+  </Folder>
+</Solution>
